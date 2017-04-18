@@ -1,1 +1,5 @@
-## # ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### Welcome to the slutprojekt wiki!
+# IdeaWire
+
+* Vad för typ av sida?
+
+
