@@ -1,0 +1,14 @@
+# IdeaWire 
+## Generates ideas for you!
+
+### Basic Info
+* Vad är det för typ av sida?
+
+Min hemsida ska hjälpa användaren att "generera" ideer, till exempel skolarbeten, namn på företag eller dylikt. Man ska också kunna spara sin profil, alltså ska det finnas en inloggning som man kan använda. Eftersom att man har en inloggning är tanken att generatorn ska bli mer och mer personlig då man ger den mer och mer information. Man kan också spara sina gamla ideer.
+
+* Vilka enheter/plattform kommer sidan att finnas på?
+
+Tanken är i grunden för desktop, sedan mobilen och sist men inte minst ipad. 
+
+### Skisser
+
