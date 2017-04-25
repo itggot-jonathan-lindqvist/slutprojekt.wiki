@@ -1,4 +1,4 @@
-# IdeaWire 
+# IdeaWire
 ## Generates ideas for you!
 
 ### Basic Info
@@ -11,4 +11,7 @@ Min hemsida ska hjälpa användaren att "generera" ideer, till exempel skolarbet
 Tanken är i grunden för desktop, sedan mobilen och sist men inte minst ipad. 
 
 ### Skisser
+(Ligger i "misc" mappen)
 
+# 2017-04-25
+Template mappar och kod till github. Började skissa på de olika vyerna, blev klar med Desktop och Mobile men inte Ipad. 
