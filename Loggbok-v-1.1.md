@@ -17,3 +17,4 @@ Tanken är i grunden för desktop, sedan mobilen och sist men inte minst ipad.
 Template mappar och kod till github. Började skissa på de olika vyerna, blev klar med Desktop och Mobile men inte Ipad. Problemet var att skapa unika vyer för varje plattform. Nästa tillfälle ska jag jobba med att skapa hemsidan för mobilen, problem jag kan stöta på då är att det inte kommer se ut som jag vill. 
 
 # 2017-05-02
+Denna lektion började jag att arbeta på självaste koden till hemisidan, blev klar med att välja färg till headern. Försökte att använda mig utav parallax för att det skulle se snyggt ut men gav upp på den iden då det var alldeles för svårt.Började också att arbeta på logan till hemsidan, gick ganska bra men det svåra var att få den att se bra ut. Det jag satsar på att göra klart tills nästa tillfälle är logan och börja jobba mer på självaste sidan. Problem som kan uppstå är i koden då något går snett.
