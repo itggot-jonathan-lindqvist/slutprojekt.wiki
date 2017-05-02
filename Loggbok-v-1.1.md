@@ -15,3 +15,5 @@ Tanken är i grunden för desktop, sedan mobilen och sist men inte minst ipad.
 
 # 2017-04-25
 Template mappar och kod till github. Började skissa på de olika vyerna, blev klar med Desktop och Mobile men inte Ipad. Problemet var att skapa unika vyer för varje plattform. Nästa tillfälle ska jag jobba med att skapa hemsidan för mobilen, problem jag kan stöta på då är att det inte kommer se ut som jag vill. 
+
+# 2017-05-02
