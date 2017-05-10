@@ -8,7 +8,7 @@ Min hemsida ska hjälpa användaren att "generera" ideer, till exempel skolarbet
 
 * Vilka enheter/plattform kommer sidan att finnas på?
 
-Tanken är i grunden för desktop, sedan mobilen och sist men inte minst ipad. 
+Tanken är i grunden för desktop (1600x900), sedan mobilen (Galaxy S5 360x640) och sist men inte minst ipad (768x1024). 
 
 ### Skisser
 (Ligger i "misc" mappen)
@@ -22,3 +22,7 @@ Denna lektion började jag att arbeta på självaste koden till hemisidan, blev 
 # 2017-05-09
 Gjorde klart logotypen, problem fanns med att den inte blev snygg (pixlig) men löste det genom att skapa en kopia utav logotypen själv fast större. Sedan började att faktiskt designa första sidan för mobilen, gick bra dock var det några mindre problem som löstes snabbt genom att hantera flex på rätt sätt. Sedan ändrade jag lite från skissen hur mobilen kommer se ut, istället för att det kommer var allt på en sida är det utspritt i steg. Detta gör det smidigare och snyggare samt lättare att följa. Lite andra ändringar är jag skapade min egen "dropdown" meny och att jag tog bort några knappar som kommer flyttas till andra sidor. 
 Nästa tillfälle ska jag lägga till en "Nästa Steg" knapp för att man ska komma till steg 2, detta känns som det kan bli svårt att få knappen på rätt plats. Men kan antagligen lösas ganska enkelt med olika divs. Jag ska också göra klart index sidan totalt (för mobil) sedan påbörja sida/steg 2. Vilket iprincip kommer se likadant så kommer inte vara några större problem.
+
+# 2017-05-10
+Gjorde klart index sidan för mobil och step2 sidan också. Skapade lite simpla "next" och "back" knappar för att unna navigera sidorna. Att skapa dessa knappar och få dem på rätt ställe var inte lika svårt som jag trodde att det skulle vara, det var i princip som att göra en footer som alltid är längst ner. Kanske har lite väl många divs och klasser men kollar på det senare när jag ska optimera sidan. 
+Det som jag ska göra nästa gång är att göra (förhoppningsvis) sista sidan för mobilen, det som kan vara svårt är att få det att se snyggt ut då jag inte vet hur det ska se ut. Jag vet inte detta för jag gick emot mina egna skisser, antigne kommer jag få skissa på en ny design eller så får jag testa mig fram.
