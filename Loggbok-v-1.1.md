@@ -32,8 +32,10 @@ Denna lektion ska jag göra klart sista sidan för mobilen, och om jag har tid �
 Denna lektionen blev jag klar med sista sidan för mobilen, började på menyn. Menyn var inte svår att skapa men har just nu problem att animera den så den åker in och ut. Det är vad jag ska göra nästa lektion och det som kommer vara svårt är att hitta ett bra sätt att animera den på. Sedan ska jag också börja jobba på Ipad sidorna och det som är svårt med det är att jag inte har en riktig design för de sidorna.
 
 # 2017-05-20
-Det jag har gjort idag är att göra klart naven för mobilen, det var svårt att göra faktiskt eftersom att jag ville förbättra animationen från gamla projekt. Detta gjorde att jag var tvungen att hitta ett nytt sätt, förut kunde jag nästan göra det enbart med CSS och lite javascript men nu krävdes det mer javascript. Jag är nöjd med resultatet för att det ser bättre ut nu men kan alltid förbättras så om jag har tid över kommer jag finslipa det ännu mer. 
+Det jag har gjort idag är att göra klart naven för mobilen, det var svårt att göra faktiskt eftersom att jag ville förbättra animationen från gamla projekt. Detta gjorde att jag var tvungen att hitta ett nytt sätt, förut kunde jag nästan göra det enbart med CSS och lite javascript men nu krävdes det mer javascript. Jag är nöjd med resultatet för att det ser bättre ut nu men kan alltid förbättras så om jag har tid över kommer jag finslipa det ännu mer.
+ 
 Skissade också iPad vyerna, de problem som jag stötte på var att skapa en unik design, något som skiljer sig från mobilen och desktop varianten. Jag löste det genom att försöka tänka helt annorlunda, resultatet blev en "card" baserad design för Ipaden med en sök funktion. (Skissen ligger nu också i misc mappen).
+
 Andra problem som uppstod vara att när jag började skapa Ipad variationen mixades koden för mobil och Ipad, till exempel om jag ändrar höjden på headern ändrar till både Ipad och mobil, detta kan lösas genom att ändra media query. Gränsvärdena är självklart fel och det är  något jag får ändra nästa gång jag jobbar med detta projekt. Och dessutom ska jag göra klart minst den enda sidan för Ipaden.
 
 Problem som kan uppstå då är media query som jag redan upptäckt men också att skapa bra cards. Ännu en sak som kan vara jobbigt att skapa är sökfunkktionen.  
