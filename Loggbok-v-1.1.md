@@ -25,10 +25,12 @@ Nästa tillfälle ska jag lägga till en "Nästa Steg" knapp för att man ska ko
 
 # 2017-05-10
 Gjorde klart index sidan för mobil och step2 sidan också. Skapade lite simpla "next" och "back" knappar för att unna navigera sidorna. Att skapa dessa knappar och få dem på rätt ställe var inte lika svårt som jag trodde att det skulle vara, det var i princip som att göra en footer som alltid är längst ner. Kanske har lite väl många divs och klasser men kollar på det senare när jag ska optimera sidan. 
+
 Det som jag ska göra nästa gång är att göra (förhoppningsvis) sista sidan för mobilen, det som kan vara svårt är att få det att se snyggt ut då jag inte vet hur det ska se ut. Jag vet inte detta för jag gick emot mina egna skisser, antigen kommer jag få skissa på en ny design eller så får jag testa mig fram.
 
 # 2017-05-16
 Denna lektion ska jag göra klart sista sidan för mobilen, och om jag har tid över ska jag göra en hamburgarmeny. Det som kan vara jobbigt är att få den sista sidan att se bra ut.
+
 Denna lektionen blev jag klar med sista sidan för mobilen, började på menyn. Menyn var inte svår att skapa men har just nu problem att animera den så den åker in och ut. Det är vad jag ska göra nästa lektion och det som kommer vara svårt är att hitta ett bra sätt att animera den på. Sedan ska jag också börja jobba på Ipad sidorna och det som är svårt med det är att jag inte har en riktig design för de sidorna.
 
 # 2017-05-20
