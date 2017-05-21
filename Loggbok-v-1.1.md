@@ -41,3 +41,8 @@ Skissade också iPad vyerna, de problem som jag stötte på var att skapa en uni
 Andra problem som uppstod vara att när jag började skapa Ipad variationen mixades koden för mobil och Ipad, till exempel om jag ändrar höjden på headern ändrar till både Ipad och mobil, detta kan lösas genom att ändra media query. Gränsvärdena är självklart fel och det är  något jag får ändra nästa gång jag jobbar med detta projekt. Och dessutom ska jag göra klart minst den enda sidan för Ipaden.
 
 Problem som kan uppstå då är media query som jag redan upptäckt men också att skapa bra cards. Ännu en sak som kan vara jobbigt att skapa är sökfunkktionen.  
+
+# 2017-05-21
+Det jag gjorde idag var att jobba på Ipad varianten, löste det med media query genom att lägga till fler attributer i css. Sedan skapade jag en footer som kommer användas i både Ipad och desktop, inga svårigheter med den. Dock ett problem som jag har stött på och inte löst är att ikonerna är för små för Ipaden. Mina ikoner är material design och får därför en bestämd storlek och om jag försöker ändra den storleken så går det inte. Om jag inte inte hittar ett sätt att ändra det i CCS:n får jag ladda ner bilder i olika storlekar och lägga dem i ett spritesheet. 
+
+Det jag ska göra nästa gång är att designa raderna med cardsen sedan borde Ipad varianten vara klar. De problem som kan förekomma kan vara att allt inte hamnar på rätt plats, men kan lösas smidigt med fler boxat i HTML: 
