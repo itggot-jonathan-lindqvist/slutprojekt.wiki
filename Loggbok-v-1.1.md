@@ -92,4 +92,11 @@ Har återigen ändrat en ganska stor del av sidan, inte visuellt men har ändrat
 
 Problem som jag stötte på när jag skulle validera var att mina switch knappar, jag fick inte ha divs inuti labels. Vet inte varför för det funkade men det gav errors så var tvungen att fixa det och blev antagligen bättre. Jag löste det genom att söka upp hur man gjorde switch knappar på ett annorlunda sätt. Sedan hade jag även ett problem på min andra html sida, "step2and3.hmtl", med i princip samma sak som förra problemet. Jag kunde inte ha attributen "button" inuti attributen "a", detta gav errors men löste genom att ta bort button. Ännu ett problem so uppstod var att när jag skapade javascriptet för att random ide generator. Men löste det med att bara testa olika lösningar.
 
-Nästa gång ska jag se om det finns fler saker jag kan optimera och jag måste kolla min dokumentering om den är rätt genomförd annars får jag fixa till det. Och om jag har tid över ska jag fixa switch knapparna så de inte är lika långa.   
+Nästa gång ska jag se om det finns fler saker jag kan optimera och jag måste kolla min dokumentering om den är rätt genomförd annars får jag fixa till det. Och om jag har tid över ska jag fixa switch knapparna så de inte är lika långa. 
+
+# 2017-06-02
+Idag optimerade jag det sista, upptäckte att det fanns jquery som var mindre alltså komprimerad. Sedan la jag till fler förklaring kommentarer, fixade även CSS:n. Med det menar jag att jag gjorde den effektivare. Gick från att till exempel skriva varje margin till att skriva "margin: 0px 0px 20px 30px;. Sedan tog jag bort alla onödiga filer. Skapade även en lagermask bild för att visa att jag kan hantera lagermaskar. 
+
+Problem/Utmaningar: Stötte inte på några.
+
+Nästa sak att göra är att lämna in uppgiften.
